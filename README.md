@@ -16,6 +16,18 @@ Official software & security tools hub by **crimscim / Roger Stokka** — IT TEC
 
 Bestilling av pakkene / Ordering: rs111000@hotmail.com
 
+## Kjøp nå – programvarepakker (Stripe, engangsbetaling)
+| Pakke | Pris | Kjøp |
+|---|---|---|
+| Passiv Overflatesjekk v1.3 | 149 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/cNidRa8XBehq68Cf9U0oM0n) |
+| Nettverks-sjekk Pro v1.0 | 199 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/14AeVe4Hl8X6eF83rc0oM0o) |
+| OpenWrt N100-pakke Lett | 249 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/bJe7sM1v9gpycx09PA0oM0p) |
+| Windows-sikkerhetssjekk Pro v1.1 | 299 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/dRm14oa1Fehq68Ce5Q0oM0q) |
+| Pentest-malpakke | 299 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/eVq6oI4Hlflu1SmaTE0oM0r) |
+| WinSec Toolkit v2.1 Komplett | 399 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/7sY28s5Lpa1a68C4vg0oM0s) |
+| Avtalepakke NO/EU/US | 499 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/3cIbJ2a1FehqfJcf9U0oM0t) |
+| TryggBedrift Logg-AI v1.1.0 | 499 kr | [Kjøp nå (Stripe)](https://buy.stripe.com/5kQdRa2zd2yI1Sm6Do0oM0u) |
+
 ## Apper (99 kr)
 | App | Kjøp |
 |---|---|
