@@ -57,6 +57,13 @@ Bestilling av pakkene / Ordering: rs111000@hotmail.com
 | Windows-sikkerhetssjekk – Liten | 12 900 kr | [Kjøp](https://buy.stripe.com/cNibJ27Tx2yI7cGf9U0oM01) |
 | TryggBedrift Log-AI – Pilot med 1 t oppsett | 9 900 kr | [Kjøp](https://buy.stripe.com/28EaEYc9N0qA2Wqf9U0oM00) |
 
+
+## Next.js RBAC + AI SaaS Starter Kit (v2.0.0)
+| Produkt | Pris | Kjøp |
+|---|---|---|
+| Stokka Next.js RBAC & AI Core Kit (v2.0) — Herdet Supabase RLS/RBAC, middleware, rate limiter, multi-provider AI-klient, admin-panel & tester | 1 490 kr | [Kjøp](https://buy.stripe.com/aFa6oIa1FddmeF8aTE0oM0v) |
+| Stokka Next.js RBAC + 4 AI-Apper Pro Bundle (v2.0) — Core Kit + FocusForge Pro, ContentForge Studio, SecGuard AI & TradeSignal Elite | 2 990 kr | [Kjøp](https://buy.stripe.com/bJe4gAehVddm9kOgdY0oM0w) |
+
 ## Kontakt / Contact
 - Utvikler / Developer: crimscim / Roger Stokka — rs111000@hotmail.com
 - Foretak: ENK Vaktmester Gruppen Stokka & Co, org.nr. 924 901 144
