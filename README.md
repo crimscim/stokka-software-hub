@@ -14,7 +14,7 @@ Official software & security tools hub by **crimscim / Roger Stokka** — IT TEC
 | TryggBedrift Logg-AI Pilot | Lokal, offline AI-logganalyse | 499 kr / $49 |
 | OpenWrt N100-pakke | Konfig, skript og guide for sikker OpenWrt-ruter | 249 kr / $25 |
 
-Bestilling av pakkene / Ordering: rs111000@hotmail.com
+Bestilling av pakkene / Ordering: post@ittechportal.com (eller rs111000@hotmail.com)
 
 ## Kjøp nå – programvarepakker (Stripe, engangsbetaling)
 | Pakke | Pris | Kjøp |
@@ -66,6 +66,8 @@ Bestilling av pakkene / Ordering: rs111000@hotmail.com
 
 ## Kontakt / Contact
 - Utvikler / Developer: crimscim / Roger Stokka — rs111000@hotmail.com
+- IT TECH INC: post@ittechportal.com — https://ittechportal.com
+- CipherRoute VPN: post@cipherroutevpn.com — https://cipherroutevpn.com
 - Foretak: ENK Vaktmester Gruppen Stokka & Co, org.nr. 924 901 144
 
 ## Lenker / Links
